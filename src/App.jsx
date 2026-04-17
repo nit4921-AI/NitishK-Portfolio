@@ -8,37 +8,31 @@ import Projects from './components/Projects'
 import Education from './components/Education'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
-import GalleryModal from './components/GalleryModal'
+import Orb from './components/Orb'
 
 function App() {
-  const [galleryData, setGalleryData] = useState(null)
-
-  const openGallery = (galleryName, title, photos) => {
-    setGalleryData({ galleryName, title, photos })
-  }
-
-  const closeGallery = () => {
-    setGalleryData(null)
-  }
-
   return (
     <div className="app">
-      <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Experience openGallery={openGallery} />
-      <Projects />
-      <Education openGallery={openGallery} />
-      <Contact />
-      <Footer />
-      {galleryData && (
-        <GalleryModal
-          title={galleryData.title}
-          photos={galleryData.photos}
-          onClose={closeGallery}
+      <div className="orb-background">
+        <Orb
+          hoverIntensity={2}
+          rotateOnHover
+          hue={0}
+          forceHoverState={false}
+          backgroundColor="#000000"
         />
-      )}
+      </div>
+      <div className="app-content">
+        <Navbar />
+        <Hero />
+        <About />
+        <Skills />
+        <Experience />
+        <Projects />
+        <Education />
+        <Contact />
+        <Footer />
+      </div>
     </div>
   )
 }

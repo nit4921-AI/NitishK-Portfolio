@@ -316,6 +316,14 @@ const ProfileCardComponent = ({
         <span className="code-symbol code-cyan" style={{'--delay': '2.5s', '--x': '90%', '--y': '50%'}}>fn( )</span>
         <span className="code-symbol code-blue" style={{'--delay': '3s', '--x': '5%', '--y': '45%'}}>=&gt;</span>
         <span className="code-symbol code-purple" style={{'--delay': '0.8s', '--x': '92%', '--y': '12%'}}>*</span>
+        <span className="code-symbol code-cyan" style={{'--delay': '1.2s', '--x': '7%', '--y': '88%'}}>if</span>
+        <span className="code-symbol code-blue" style={{'--delay': '2.8s', '--x': '88%', '--y': '65%'}}>for</span>
+        <span className="code-symbol code-purple" style={{'--delay': '1.8s', '--x': '45%', '--y': '92%'}}>class</span>
+        <span className="code-symbol code-cyan" style={{'--delay': '3.2s', '--x': '25%', '--y': '35%'}}>const</span>
+        <span className="code-symbol code-blue" style={{'--delay': '0.3s', '--x': '70%', '--y': '8%'}}>def</span>
+        <span className="code-symbol code-purple" style={{'--delay': '2.3s', '--x': '12%', '--y': '55%'}}>var</span>
+        <span className="code-symbol code-cyan" style={{'--delay': '1.6s', '--x': '95%', '--y': '88%'}}>++</span>
+        <span className="code-symbol code-blue" style={{'--delay': '3.5s', '--x': '35%', '--y': '68%'}}>===</span>
       </div>
       <div ref={shellRef} className="pc-card-shell">
         <section className="pc-card">

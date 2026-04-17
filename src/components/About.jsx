@@ -17,7 +17,7 @@ const About = () => {
               handle="nit4921-AI"
               status="Available for Hire"
               contactText="Contact Me"
-              avatarUrl="/profile.jpg"
+              avatarUrl="/profile-new.jpg"
               showUserInfo={false}
               enableTilt={true}
               enableMobileTilt={false}

@@ -41,6 +41,22 @@ body {
     padding: 0 20px;
 }
 
+/* Orb Background */
+.orb-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.app-content {
+    position: relative;
+    z-index: 1;
+}
+
 /* Navigation */
 .navbar {
     position: fixed;
@@ -511,6 +527,32 @@ section {
     border: 1px solid var(--border-color);
 }
 
+.company-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.company-logo {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    background: white;
+    border-radius: 12px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.company-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
 .timeline-content:hover {
     transform: translateX(5px);
     box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
@@ -640,20 +682,23 @@ section {
     border-color: var(--primary-color);
 }
 
-.education-icon {
+.education-logo {
     width: 80px;
     height: 80px;
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    border-radius: 50%;
+    background: white;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 auto 1.5rem;
+    padding: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
 }
 
-.education-icon i {
-    font-size: 2rem;
-    color: white;
+.education-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .education-card h3 {

@@ -111,10 +111,9 @@
   mask-size: 150%;
   mask-position: top calc(200% - (var(--background-y) * 5)) left calc(100% - var(--background-x));
   transition: filter 0.8s ease;
-  filter: brightness(0.66) contrast(1.33) saturate(0.33) opacity(0.5);
-  animation: holo-bg 18s linear infinite;
-  animation-play-state: running;
-  mix-blend-mode: color-dodge;
+  filter: brightness(0.66) contrast(1.33) saturate(0.33) opacity(0);
+  animation: none;
+  mix-blend-mode: normal;
 }
 
 .pc-shine,
@@ -177,7 +176,7 @@
 
 .pc-card:hover .pc-shine,
 .pc-card.active .pc-shine {
-  filter: brightness(0.85) contrast(1.5) saturate(0.5);
+  filter: brightness(0.66) contrast(1.33) saturate(0.33) opacity(0);
   animation-play-state: paused;
 }
 
@@ -185,39 +184,28 @@
 .pc-card.active .pc-shine::before,
 .pc-card:hover .pc-shine::after,
 .pc-card.active .pc-shine::after {
-  opacity: 1;
+  opacity: 0;
 }
 
 .pc-shine::before {
-  opacity: 0.1;
-  background-image: linear-gradient(
-    45deg,
-    var(--sunpillar-4),
-    var(--sunpillar-5),
-    var(--sunpillar-6)
-  );
-  background-size: 250% 250%;
-  background-position: var(--pointer-x) var(--pointer-y);
-  mix-blend-mode: overlay;
+  opacity: 0;
+  background-image: none;
+  mix-blend-mode: normal;
 }
 
 .pc-shine::after {
-  opacity: 0.1;
+  opacity: 0;
   background-size: 200% 300%;
   background-position: 0 var(--background-y);
-  mix-blend-mode: soft-light;
+  mix-blend-mode: normal;
 }
 
 .pc-glare {
   transform: translate3d(0, 0, 1.1px);
   overflow: hidden;
-  opacity: 0.1;
-  background-image: radial-gradient(
-    farthest-corner circle at var(--pointer-x) var(--pointer-y),
-    rgba(255, 255, 255, 0.3) 12%,
-    rgba(0, 0, 0, 0) 90%
-  );
-  mix-blend-mode: soft-light;
+  opacity: 0;
+  background-image: none;
+  mix-blend-mode: normal;
   z-index: 4;
 }
 
@@ -347,30 +335,37 @@
 }
 
 .pc-details {
-  width: 100%;
+  width: calc(100% - 2rem);
+  max-width: calc(100% - 2rem);
   position: absolute;
-  top: 3em;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   flex-direction: column;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
 }
 
 .pc-details h3 {
   font-weight: 600;
   margin: 0;
-  font-size: min(5svh, 3em);
-  margin: 0;
+  font-size: 1.5rem;
   color: #fff;
+  white-space: nowrap;
 }
 
 .pc-details p {
-  font-weight: 600;
+  font-weight: 500;
   position: relative;
-  top: -12px;
+  top: 0;
   white-space: nowrap;
-  font-size: 16px;
-  margin: 0 auto;
-  width: min-content;
-  color: #fff;
+  font-size: 0.875rem;
+  margin: 0.25rem 0 0 0;
+  width: auto;
+  color: #e0e0e0;
 }
 
 @keyframes glow-bg {
@@ -406,15 +401,16 @@
   }
 
   .pc-details {
-    top: 2em;
+    top: 0.75rem;
+    padding: 0.4rem 0.8rem;
   }
 
   .pc-details h3 {
-    font-size: min(4svh, 2.5em);
+    font-size: 1.25rem;
   }
 
   .pc-details p {
-    font-size: 14px;
+    font-size: 0.75rem;
   }
 
   .pc-user-info {
