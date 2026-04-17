@@ -1,0 +1,103 @@
+╔══════════════════════════════════════════════════════════════════╗
+║         📸 SUPPORTED IMAGE FORMATS - QUICK REFERENCE             ║
+╚══════════════════════════════════════════════════════════════════╝
+
+✅ ALL THESE FORMATS WORK PERFECTLY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Format     Extensions           Example File Names
+  ────────   ────────────────    ──────────────────────────
+  JPG        .jpg  .JPG          photo1.jpg  photo2.JPG
+  JPEG       .jpeg .JPEG          photo3.jpeg mtech1.JPEG
+  PNG        .png  .PNG           photo4.png  btech2.PNG
+
+
+🎨 YOU CAN MIX AND MATCH FORMATS!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Example: Use different formats in the same gallery
+
+dell: {
+    photos: [
+        { src: 'images/dell/photo1.jpg', caption: 'First day' },
+        { src: 'images/dell/photo2.png', caption: 'Team photo' },
+        { src: 'images/dell/photo3.jpeg', caption: 'Project demo' },
+    ]
+}
+
+
+📝 NAMING EXAMPLES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ CORRECT:
+   photo1.jpg
+   photo2.jpeg
+   photo3.png
+   mtech1.JPG
+   btech2.PNG
+
+❌ AVOID:
+   photo 1.jpg        (spaces - use photo_1.jpg or photo-1.jpg)
+   my photo.jpeg      (spaces - use my_photo.jpeg or my-photo.jpeg)
+
+
+💡 BEST PRACTICES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Use lowercase extensions (.jpg, .png, .jpeg) for consistency
+2. Match file extension exactly in script.js
+3. If file is "photo1.JPG", use 'images/dell/photo1.JPG' (not .jpg)
+4. PNG is best for graphics/logos with transparency
+5. JPG/JPEG is best for photos (smaller file size)
+
+
+🔍 CASE SENSITIVITY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Windows is usually case-insensitive, but be precise:
+
+  Actual File:         photo1.JPG
+  In script.js use:    'images/dell/photo1.JPG'  ✅
+  NOT:                 'images/dell/photo1.jpg'  ❌ (may fail on some systems)
+
+
+📊 FORMAT COMPARISON:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Format   Best For              File Size   Quality   Transparency
+  ──────   ───────────────────   ─────────   ───────   ────────────
+  JPG      Photos, portraits     Smaller     Good      No
+  JPEG     Same as JPG           Smaller     Good      No
+  PNG      Graphics, logos       Larger      Excellent Yes
+
+
+🎯 RECOMMENDED SETTINGS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Use JPG/JPEG for photographs (better compression)
+• Use PNG for images with text or graphics
+• Keep file size under 1MB (use tinypng.com to compress)
+• Resolution: 1920x1080 or smaller recommended
+
+
+✨ QUICK SETUP EXAMPLE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Save your photos:
+   images/dell/team.jpg       ← JPG photo
+   images/dell/office.png     ← PNG screenshot
+   images/dell/award.jpeg     ← JPEG photo
+
+2. Add to script.js:
+   dell: {
+       photos: [
+           { src: 'images/dell/team.jpg', caption: 'Amazing team' },
+           { src: 'images/dell/office.png', caption: 'Office space' },
+           { src: 'images/dell/award.jpeg', caption: 'Award ceremony' }
+       ]
+   }
+
+3. Save, refresh browser, done! 🎉
+
+
+Need help? See HOW_TO_ADD_PHOTOS.md for detailed instructions.
